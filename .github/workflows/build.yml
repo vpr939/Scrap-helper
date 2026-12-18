@@ -24,7 +24,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Extract project
-        run: unzip ScrapHelper-OneButton.zip -d .
+        run: ScrapHelper-Rounded-Panel.zip -d .
 
       - name: Build APK
         working-directory: ./ScrapHelper
