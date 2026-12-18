@@ -24,7 +24,7 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Extract project
-        run: unzip ScrapHelper-Android-Source-FIXED.zip -d .
+        run: unzip ScrapHelper-OneButton.zip -d .
 
       - name: Build APK
         working-directory: ./ScrapHelper
